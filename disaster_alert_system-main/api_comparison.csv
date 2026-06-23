@@ -1,0 +1,11 @@
+API/Service,Category,Free Tier,API Key Required,Real-time,Coverage,Update Frequency,Data Format,Best For,Cost (Monthly)
+Open-Meteo,Weather,Unlimited,❌ No,Hourly,Global,Every hour,JSON,Weather forecast,Free
+IMD Weather,Weather,Unlimited,❌ No,Real-time,India,Every hour,JSON,India weather,Free
+IMD Warnings,Weather Alerts,Unlimited,❌ No,Real-time,India,Every 6 hours,JSON,Weather warnings,Free
+USGS Earthquake,Earthquakes,Unlimited,❌ No,Real-time,Global,Every minute,GeoJSON,Seismic data,Free
+NASA GIBS,Satellite,Unlimited,❌ No,Daily,Global,Daily,WMS Tiles,Visual monitoring,Free
+NDMA SACHET,Disaster Alerts,RSS Feed,❌ No,Real-time,India,Real-time,RSS,Official alerts,Free
+Copernicus,Satellite,Limited,✅ Yes,Near real-time,Global,5 days,NetCDF,Europe satellite data,Free (limited)
+Google Earth Engine,Satellite/Analysis,Free for research,✅ Yes,Daily/Weekly,Global,Variable,Cloud optimized,AI analysis,Free (limited)
+Twilio WhatsApp,Notifications,50 msgs/month (trial),✅ Yes,Instant,150+ countries,On send,JSON,Quick testing,$0.0075/msg
+WhatsApp Business API,Notifications,Pay per msg,✅ Yes,Instant,Global,On send,JSON,Production alerts,$0.05-0.15/msg

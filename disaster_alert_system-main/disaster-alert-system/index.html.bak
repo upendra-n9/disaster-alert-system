@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Disaster Alert System</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f0f2f5;
+            color: #333;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        /* Cards */
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+            margin-bottom: 20px;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+        }
+
+        h1 {
+            text-align: center;
+            color: #1a1a1a;
+            margin-bottom: 30px;
+        }
+
+        h3 {
+            margin-top: 0;
+            color: #444;
+        }
+
+        /* Inputs & Buttons */
+        input {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #e1e4e8;
+            border-radius: 8px;
+            font-size: 16px;
+            box-sizing: border-box;
+            transition: border-color 0.2s;
+        }
+
+        input:focus {
+            border-color: #007bff;
+            outline: none;
+        }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        /* Steps */
+        .step {
+            display: none;
+            animation: fadeIn 0.5s;
+        }
+
+        .step.active {
+            display: block;
+        }
+
+        /* Map */
+        #map {
+            height: 400px;
+            width: 100%;
+            border-radius: 12px;
+            margin-top: 20px;
+            z-index: 1;
+        }
+
+        /* Tags/Badges */
+        .badge {
+            display: inline-block;
+            padding: 6px 12px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+            margin-right: 8px;
+        }
+
+        .badge-loc {
+            background: #e3f2fd;
+            color: #1976d2;
+        }
+
+        /* Advice Cards */
+        .advice-item {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 12px;
+            margin-bottom: 10px;
+            border-left: 5px solid #ccc;
+        }
+
+        .advice-icon {
+            font-size: 24px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Hero Map Styles */
+        .hero-section {
+            position: relative;
+            height: 550px;
+            background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+            margin-bottom: -50px;
+            overflow: hidden;
+        }
+
+        #hero-map {
+            height: 100%;
+            width: 100%;
+            opacity: 0.85;
+            filter: brightness(1.1) contrast(0.9);
+        }
+
+        /* Text Overlay - Higher z-index */
+        .hero-overlay {
+            position: absolute;
+            top: 60px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            color: white;
+            z-index: 2000;
+            /* Increased */
+            pointer-events: none;
+            width: 100%;
+            padding: 0 20px;
+        }
+
+        .hero-overlay h1 {
+            font-size: 3.2rem;
+            margin: 0;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            text-shadow: 0 6px 30px rgba(0, 0, 0, 0.9), 0 2px 10px rgba(0, 0, 0, 0.8);
+            background: linear-gradient(to bottom, #ffffff 0%, #e0e7ff 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-overlay p {
+            font-size: 1.3rem;
+            opacity: 0.95;
+            margin-top: 12px;
+            text-shadow: 0 4px 20px rgba(0, 0, 0, 0.9), 0 2px 8px rgba(0, 0, 0, 0.7);
+            font-weight: 500;
+            color: #e0e7ff;
+        }
+
+        /* City Marker - Show AQI Data */
+        .city-marker {
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 25px;
+            padding: 6px 14px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 3px;
+            font-weight: 700;
+            font-size: 11px;
+            color: #1a1a1a;
+            white-space: nowrap;
+            transform: translate(-50%, -50%);
+            border: 2px solid rgba(0, 0, 0, 0.15);
+            min-width: 80px;
+        }
+
+        .city-name {
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .city-aqi {
+            font-size: 10px;
+            padding: 2px 8px;
+            border-radius: 12px;
+            font-weight: 600;
+            margin-top: 2px;
+        }
+
+        .aqi-good {
+            background: #28a745;
+            color: white;
+        }
+
+        .aqi-moderate {
+            background: #ffc107;
+            color: #1a1a1a;
+        }
+
+        .aqi-poor {
+            background: #fd7e14;
+            color: white;
+        }
+
+        .aqi-unhealthy {
+            background: #dc3545;
+            color: white;
+        }
+
+        /* Detailed Form */
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .full-width {
+            grid-column: span 2;
+        }
+
+        /* Pulse Animation */
+        .pulse {
+            animation: pulse-red 2s infinite;
+        }
+
+        @keyframes pulse-red {
+            0% {
+                box-shadow: 0 0 0 0 rgba(220, 53, 69, 0.7);
+            }
+
+            70% {
+                box-shadow: 0 0 0 10px rgba(220, 53, 69, 0);
+            }
+
+            100% {
+                box-shadow: 0 0 0 0 rgba(220, 53, 69, 0);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div id="hero-map"></div>
+        <div class="hero-overlay">
+            <h1>Disaster Alert System</h1>
+            <p>Live Monitoring of Weather, Earthquakes & Air Quality</p>
+        </div>
+    </div>
+
+    <div class="container" style="position: relative; z-index: 10;">
+
+        <!-- Registration Card -->
+        <div class="card">
+            <h3>📍 Register Your Safe Zone</h3>
+            <p style="color: #666; margin-bottom: 20px;">We need your exact location to send precise alerts.</p>
+
+            <div class="form-grid">
+                <div class="full-width">
+                    <label>Full Name</label>
+                    <input type="text" id="name" placeholder="e.g. Rahul Sharma">
+                </div>
+
+                <div class="full-width">
+                    <label>Email Address</label>
+                    <input type="email" id="email" placeholder="name@example.com">
+                </div>
+
+                <div>
+                    <label>House No / Building</label>
+                    <input type="text" id="house" placeholder="e.g. Flat 402, Sunshine Apts">
+                </div>
+
+                <div>
+                    <label>Street / Area</label>
+                    <input type="text" id="street" placeholder="e.g. MG Road, Indiranagar">
+                </div>
+
+                <div>
+                    <label>City</label>
+                    <input type="text" id="city" placeholder="e.g. Bangalore">
+                </div>
+
+                <div>
+                    <label>Pincode</label>
+                    <input type="text" id="pincode" placeholder="e.g. 560038">
+                </div>
+
+                <div class="full-width" style="margin-top: 10px; display: flex; gap: 10px;">
+                    <button onclick="useCurrentLocation()" style="background: #007bff; flex: 1;">📍 Use My Current
+                        Location</button>
+                    <button onclick="locateUser()" style="background: #28a745; flex: 1;">🔍 Search Address</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Confirmation Section (Hidden initially) -->
+        <div id="confirm-section" class="card step">
+            <h3>🏡 Confirm Location</h3>
+            <p>Is this the correct spot?</p>
+            <div id="confirm-map" style="height: 300px; border-radius: 8px; margin-bottom: 15px;"></div>
+            <div id="advice-container"></div>
+            <button onclick="finalizeRegistration()">✅ Yes, Register Me</button>
+        </div>
+
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        const API_URL = 'http://localhost:8000';
+        let foundLat = 0, foundLon = 0;
+        let confirmMap = null;
+
+        // Initialize Hero Map with Lighter Tiles
+        const heroMap = L.map('hero-map', {
+            center: [21.0, 78.0],
+            zoom: 5,
+            zoomControl: false,
+            attributionControl: false,
+            scrollWheelZoom: false,
+            dragging: false
+        });
+
+        // Use Lighter CartoDB Voyager instead of Dark
+        L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png', {
+            attribution: '© OpenStreetMap, © CartoDB'
+        }).addTo(heroMap);
+
+        // Fetch Major Cities Data and Show AQI
+        async function loadHeroMap() {
+            try {
+                const response = await fetch(`${API_URL}/weather/major-cities`);
+                const data = await response.json();
+
+                data.cities.forEach(city => {
+                    // Extract AQI from details
+                    let aqiValue = 'N/A';
+                    let aqiClass = 'aqi-good';
+
+                    if (city.details && city.details.length > 0) {
+                        const aqiItem = city.details.find(item => item.type === 'AQI');
+                        if (aqiItem) {
+                            // Extract number from text like "Air Quality is Good (45)"
+                            const match = aqiItem.text.match(/\((\d+)\)/);
+                            if (match) {
+                                aqiValue = match[1];
+                                const aqi = parseInt(aqiValue);
+
+                                if (aqi <= 50) aqiClass = 'aqi-good';
+                                else if (aqi <= 100) aqiClass = 'aqi-moderate';
+                                else if (aqi <= 150) aqiClass = 'aqi-poor';
+                                else aqiClass = 'aqi-unhealthy';
+                            }
+                        }
+                    }
+
+                    const el = document.createElement('div');
+                    el.className = 'city-marker';
+                    el.innerHTML = `
+                        <div class="city-name">${city.icon} ${city.name}</div>
+                        <div class="city-aqi ${aqiClass}">AQI ${aqiValue}</div>
+                    `;
+
+                    L.marker([city.lat, city.lon], {
+                        icon: L.divIcon({
+                            className: 'custom-icon',
+                            html: el.outerHTML,
+                            iconSize: [90, 50],
+                            iconAnchor: [45, 25]
+                        })
+                    }).addTo(heroMap);
+                });
+            } catch (e) { console.error("Hero map error", e); }
+        }
+        loadHeroMap();
+
+        // Step 1: Use Browser GPS Location
+        async function useCurrentLocation() {
+            if (!navigator.geolocation) {
+                return alert("Geolocation is not supported by your browser.");
+            }
+
+            // Show loading state
+            const btn = event.target;
+            const originalText = btn.innerHTML;
+            btn.innerHTML = "⏳ Getting Location...";
+            btn.disabled = true;
+
+            navigator.geolocation.getCurrentPosition(
+                async (position) => {
+                    // Step 2: Got GPS Coordinates
+                    foundLat = position.coords.latitude;
+                    foundLon = position.coords.longitude;
+
+                    // Step 3: Reverse Geocode to get Address
+                    try {
+                        const response = await fetch(`https://nominatim.openstreetmap.org/reverse?format=json&lat=${foundLat}&lon=${foundLon}`);
+                        const data = await response.json();
+
+                        // Step 4: Auto-fill Form Fields
+                        if (data.address) {
+                            const addr = data.address;
+                            document.getElementById('house').value = addr.house_number || '';
+                            document.getElementById('street').value = addr.road || addr.neighbourhood || '';
+                            document.getElementById('city').value = addr.city || addr.town || addr.village || '';
+                            document.getElementById('pincode').value = addr.postcode || '';
+                        }
+
+                        // Step 5: Show Confirmation Map
+                        document.getElementById('confirm-section').style.display = 'block';
+
+                        if (!confirmMap) {
+                            confirmMap = L.map('confirm-map').setView([foundLat, foundLon], 16);
+                            L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(confirmMap);
+                        } else {
+                            confirmMap.setView([foundLat, foundLon], 16);
+                        }
+
+                        L.marker([foundLat, foundLon]).addTo(confirmMap)
+                            .bindPopup("<b>📍 Your Current Location</b>").openPopup();
+
+                        // Step 6: Fetch Safety Advice
+                        fetchAdvice(foundLat, foundLon);
+
+                        // Scroll to confirmation
+                        document.getElementById('confirm-section').scrollIntoView({ behavior: 'smooth' });
+
+                        // Reset button
+                        btn.innerHTML = originalText;
+                        btn.disabled = false;
+
+                    } catch (e) {
+                        console.error(e);
+                        alert("Failed to get address. But we have your location!");
+                        btn.innerHTML = originalText;
+                        btn.disabled = false;
+                    }
+                },
+                (error) => {
+                    // Handle GPS Error
+                    let errorMsg = "Location access denied.";
+                    if (error.code === 1) errorMsg = "You denied location access. Please enable it in browser settings.";
+                    if (error.code === 2) errorMsg = "Location unavailable. Try again.";
+                    if (error.code === 3) errorMsg = "Location request timed out.";
+
+                    alert(errorMsg);
+                    btn.innerHTML = originalText;
+                    btn.disabled = false;
+                }
+            );
+        }
+
+        async function locateUser() {
+            const house = document.getElementById('house').value;
+            const street = document.getElementById('street').value;
+            const city = document.getElementById('city').value;
+            const pincode = document.getElementById('pincode').value;
+
+            if (!city) return alert("Please enter at least a City");
+
+            const query = `${house}, ${street}, ${city}, ${pincode}`;
+
+            try {
+                const response = await fetch(`https://nominatim.openstreetmap.org/search?format=json&q=${encodeURIComponent(query)}`);
+                const data = await response.json();
+
+                if (data.length > 0) {
+                    foundLat = parseFloat(data[0].lat);
+                    foundLon = parseFloat(data[0].lon);
+
+                    document.getElementById('confirm-section').style.display = 'block';
+
+                    // Init Confirm Map
+                    if (!confirmMap) {
+                        confirmMap = L.map('confirm-map').setView([foundLat, foundLon], 15);
+                        L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(confirmMap);
+                    } else {
+                        confirmMap.setView([foundLat, foundLon], 15);
+                    }
+
+                    L.marker([foundLat, foundLon]).addTo(confirmMap)
+                        .bindPopup("<b>Your Location</b>").openPopup();
+
+                    // Fetch Advice
+                    fetchAdvice(foundLat, foundLon);
+
+                    // Scroll to confirm section
+                    document.getElementById('confirm-section').scrollIntoView({ behavior: 'smooth' });
+
+                } else {
+                    alert("Could not find address. Try being less specific (e.g. just City and Street).");
+                }
+            } catch (e) {
+                console.error(e);
+                alert("Location search failed.");
+            }
+        }
+
+        async function fetchAdvice(lat, lon) {
+            try {
+                const response = await fetch(`${API_URL}/weather/advice?lat=${lat}&lon=${lon}`);
+                const data = await response.json();
+                const container = document.getElementById('advice-container');
+
+                if (data.advice && data.advice.length > 0) {
+                    container.innerHTML = `<h4>💡 Safety Report</h4>` + data.advice.map(item => `
+                        <div class="advice-item">
+                            <span class="advice-icon">${item.icon}</span>
+                            <span>${item.text}</span>
+                        </div>
+                    `).join('');
+                }
+            } catch (e) { console.error(e); }
+        }
+
+        async function finalizeRegistration() {
+            const email = document.getElementById('email').value;
+            if (!email) return alert("Please enter your email");
+
+            try {
+                const response = await fetch(`${API_URL}/user/register`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        email: email,
+                        home_location: { lat: foundLat, lon: foundLon },
+                        workplace_location: null
+                    })
+                });
+
+                if (response.ok) {
+                    alert("✅ Registration Complete! You are safe.");
+                    location.reload();
+                }
+            } catch (e) {
+                console.error(e);
+                alert("Registration failed");
+            }
+        }
+    </script>
+</body>
+
+</html>

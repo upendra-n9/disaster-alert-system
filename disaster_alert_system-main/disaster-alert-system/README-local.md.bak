@@ -1,0 +1,36 @@
+Run backend locally (Windows PowerShell)
+
+1. Install Python 3.10+ from https://www.python.org/downloads/ and ensure `python` is in PATH.
+
+2. In PowerShell:
+
+```powershell
+cd 'C:\Users\akash\Downloads\New folder (2)\project-disaster\disaster-alert-system'
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install --upgrade pip
+pip install -r requirements.txt
+# (Optional) Ensure .env contains DISABLE_MONITORING=true for local dev
+python -m uvicorn main:app --reload --host 127.0.0.1 --port 8000
+```
+
+3. Open `http://localhost:8000` to verify the API root.
+
+Frontend (Next.js)
+
+1. In a separate terminal, install and run the Next app:
+
+```powershell
+cd 'C:\Users\akash\Downloads\New folder (2)\project-disaster\disaster-alert-next'
+npm install
+npm run dev
+```
+
+2. Open `http://localhost:3000` to view the site.
+
+Notes
+
+- I updated `database.py` to fall back to a local `sqlite:///./disaster.db` when `DATABASE_URL` is empty.
+- I added `DISABLE_MONITORING=true` to `.env` so the scheduler won't call external APIs or the remote DB during local development.
+- Admin header secret is now read from `ADMIN_SECRET` (defaults to `2004`).
+- To re-enable monitoring and remote DB, restore `DATABASE_URL` in `.env` and set `DISABLE_MONITORING=false`.

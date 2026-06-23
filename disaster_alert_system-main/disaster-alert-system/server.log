@@ -1,0 +1,656 @@
+INFO:     Started server process [27560]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+✓ Disaster monitoring scheduler started
+[2025-12-01 23:02:31.571149] Starting disaster monitoring...
+[2025-12-01 23:07:31.570686] Starting disaster monitoring...
+INFO:     127.0.0.1:60071 - "GET /admin/users HTTP/1.1" 200 OK
+[2025-12-01 23:12:31.613523] Starting disaster monitoring...
+[2025-12-01 23:17:31.570236] Starting disaster monitoring...
+[2025-12-01 23:22:31.570549] Starting disaster monitoring...
+INFO:     127.0.0.1:60287 - "OPTIONS /admin/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60287 - "GET /admin/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60290 - "GET /admin/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60290 - "GET /admin/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60301 - "GET /system/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60302 - "GET /alerts/active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60303 - "GET /weather/major-cities HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60334 - "GET /admin/users HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60349 - "GET /system/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60350 - "GET /alerts/active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60351 - "GET /weather/major-cities HTTP/1.1" 200 OK
+[2025-12-01 23:27:31.569757] Starting disaster monitoring...
+INFO:     127.0.0.1:60381 - "GET /system/stats HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60383 - "GET /alerts/active HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60385 - "GET /weather/major-cities HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60404 - "OPTIONS /auth/create-profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60404 - "POST /auth/create-profile HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60405 - "GET /alerts/active?lat=12.965471848042249&lon=77.71780194577518 HTTP/1.1" 200 OK
+🔍 Scanning 98 cities for category: cyclone
+INFO:     127.0.0.1:60413 - "GET /alerts/filter?category=cyclone HTTP/1.1" 200 OK
+🔍 Scanning 98 cities for category: cyclone
+INFO:     127.0.0.1:60413 - "GET /alerts/filter?category=cyclone HTTP/1.1" 200 OK
+🔍 Scanning 98 cities for category: cyclone
+INFO:     127.0.0.1:60420 - "GET /alerts/filter?category=cyclone HTTP/1.1" 200 OK
+🔍 Scanning 98 cities for category: earthquake
+🔍 Scanning 98 cities for category: aqi
+INFO:     127.0.0.1:60520 - "GET /alerts/filter?category=aqi HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60420 - "GET /alerts/filter?category=earthquake HTTP/1.1" 200 OK
+🔍 Scanning 98 cities for category: aqi
+INFO:     127.0.0.1:60420 - "GET /alerts/filter?category=aqi HTTP/1.1" 200 OK
+🔍 Scanning 98 cities for category: aqi
+INFO:     127.0.0.1:60420 - "GET /alerts/filter?category=aqi HTTP/1.1" 200 OK
+🔍 Scanning 98 cities for category: flood
+🔍 Scanning 98 cities for category: drought
+INFO:     127.0.0.1:60927 - "GET /alerts/filter?category=drought HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60827 - "GET /alerts/filter?category=flood HTTP/1.1" 200 OK
+🔍 Scanning 98 cities for category: flood
+INFO:     127.0.0.1:60827 - "GET /alerts/filter?category=flood HTTP/1.1" 200 OK
+🔍 Scanning 98 cities for category: flood
+INFO:     127.0.0.1:61040 - "GET /alerts/filter?category=flood HTTP/1.1" 200 OK
+🔍 Scanning 98 cities for category: flood
+INFO:     127.0.0.1:61156 - "GET /alerts/filter?category=flood HTTP/1.1" 200 OK
+🔍 Scanning 98 cities for category: flood
+INFO:     127.0.0.1:61264 - "GET /alerts/filter?category=flood HTTP/1.1" 200 OK
+🔍 Scanning 98 cities for category: flood
+INFO:     127.0.0.1:61401 - "GET /alerts/filter?category=flood HTTP/1.1" 200 OK
+🔍 Scanning 98 cities for category: flood
+INFO:     127.0.0.1:61507 - "GET /alerts/filter?category=flood HTTP/1.1" 200 OK
+🔍 Scanning 98 cities for category: flood
+INFO:     127.0.0.1:61621 - "GET /alerts/filter?category=flood HTTP/1.1" 200 OK
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-01 23:37:31 IST)" was missed by 0:04:09.135660
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-01 23:52:31 IST)" was missed by 0:04:33.235024
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 00:07:31 IST)" was missed by 0:04:49.210712
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 00:27:31 IST)" was missed by 0:02:13.222125
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 00:42:31 IST)" was missed by 0:02:54.186804
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 00:57:31 IST)" was missed by 0:04:10.158241
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 01:17:31 IST)" was missed by 0:00:46.136982
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 01:32:31 IST)" was missed by 0:03:20.128588
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 01:52:31 IST)" was missed by 0:00:08.095723
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 02:07:31 IST)" was missed by 0:00:49.090742
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 02:22:31 IST)" was missed by 0:02:08.060868
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 02:37:31 IST)" was missed by 0:02:22.116635
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 02:52:31 IST)" was missed by 0:03:53.991876
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 03:07:31 IST)" was missed by 0:04:14.973718
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 03:22:31 IST)" was missed by 0:04:21.937672
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 03:42:31 IST)" was missed by 0:01:18.917163
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 03:57:31 IST)" was missed by 0:02:11.872230
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 04:12:31 IST)" was missed by 0:04:21.842347
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 04:32:31 IST)" was missed by 0:01:24.796296
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 04:47:31 IST)" was missed by 0:03:11.725282
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 05:22:31 IST)" was missed by 0:01:48.450038
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 05:37:31 IST)" was missed by 0:03:49.692004
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 05:57:31 IST)" was missed by 0:00:18.623687
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 06:12:31 IST)" was missed by 0:02:00.594688
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 06:27:31 IST)" was missed by 0:02:37.592719
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 06:47:31 IST)" was missed by 0:00:18.570586
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 07:02:31 IST)" was missed by 0:01:57.539111
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 07:17:31 IST)" was missed by 0:04:55.498816
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 07:37:31 IST)" was missed by 0:02:28.472206
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 07:52:31 IST)" was missed by 0:02:49.451121
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 08:12:31 IST)" was missed by 0:00:50.417861
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 08:27:31 IST)" was missed by 0:02:39.393631
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 08:42:31 IST)" was missed by 0:04:10.433836
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 09:02:31 IST)" was missed by 0:00:38.325881
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 09:17:31 IST)" was missed by 0:02:23.307216
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 09:37:31 IST)" was missed by 0:00:02.288187
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 09:52:31 IST)" was missed by 0:00:40.316122
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 10:07:31 IST)" was missed by 0:02:40.269443
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 10:22:31 IST)" was missed by 0:04:47.222990
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 10:42:31 IST)" was missed by 0:01:09.182422
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 10:57:31 IST)" was missed by 0:01:16.226866
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 11:12:31 IST)" was missed by 0:03:18.103711
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 11:27:31 IST)" was missed by 0:04:22.061684
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 11:47:31 IST)" was missed by 0:01:32.018533
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 12:02:31 IST)" was missed by 0:03:20.991551
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 12:22:31 IST)" was missed by 0:00:40.973567
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 12:37:31 IST)" was missed by 0:03:39.953694
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 12:52:31 IST)" was missed by 0:03:41.916601
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 13:07:31 IST)" was missed by 0:04:55.962488
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 13:37:31 IST)" was missed by 0:02:39.337851
+[2025-12-02 05:02:32.264500] Starting disaster monitoring...
+Error in monitoring: (psycopg2.OperationalError) could not receive data from server: Operation timed out
+SSL SYSCALL error: Operation timed out
+
+[SQL: SELECT users.id AS users_id, users.email AS users_email, users.full_name AS users_full_name, users.phone AS users_phone, users.home_location AS users_home_location, users.workplace_location AS users_workplace_location, users.frequent_locations AS users_frequent_locations 
+FROM users]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+[2025-12-02 07:17:31.571484] Starting disaster monitoring...
+[2025-12-02 13:07:31.573854] Starting disaster monitoring...
+Error in monitoring: (psycopg2.OperationalError) could not receive data from server: Operation timed out
+SSL SYSCALL error: Operation timed out
+
+[SQL: SELECT users.id AS users_id, users.email AS users_email, users.full_name AS users_full_name, users.phone AS users_phone, users.home_location AS users_home_location, users.workplace_location AS users_workplace_location, users.frequent_locations AS users_frequent_locations 
+FROM users]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+🔍 Scanning 98 cities for category: flood
+Error checking Bareilly: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Thiruvananthapuram: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Dhanbad: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Navi Mumbai: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Jabalpur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Mumbai: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Rajkot: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Guwahati: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Bhubaneswar: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Gurgaon: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Warangal: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Bhiwandi: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Guntur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Moradabad: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Tiruchirappalli: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Mysore: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Meerut: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Raipur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Nanded: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Noida: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Bhavnagar: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Nellore: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Siliguri: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Ujjain: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Gulbarga: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Akola: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Gaya: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Malegaon: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Ulhasnagar: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Erode: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Belgaum: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Tirunelveli: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Sangli-Miraj & Kupwad: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Ajmer: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Saharanpur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Jalgaon: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [None]
+Error checking Bengaluru: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Jaipur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Srinagar: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Allahabad: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Kota: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Chandigarh: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Aligarh: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Jalandhar: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Salem: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Mira-Bhayandar: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Bikaner: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Amravati: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Jamshedpur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Cuttack: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Bhilai: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Firozabad: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Kochi: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Dehradun: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Durgapur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Asansol: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Rourkela: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Kolhapur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Jamnagar: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Loni: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Jhansi: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Jammu: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Mangalore: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Ambattur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Udaipur: Connection timeout to host https://api.open-meteo.com/v1/forecastRun time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 13:42:31 IST)" was missed by 0:00:10.685596
+
+Error checking Maheshtala: Connection timeout to host https://api.open-meteo.com/v1/forecast
+INFO:     127.0.0.1:62543 - "GET /weather/major-cities HTTP/1.1" 500 Internal Server Error
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 1122, in _wrap_create_connection
+    return await self._loop.create_connection(*args, **kwargs, sock=sock)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "uvloop/loop.pyx", line 2088, in create_connection
+  File "uvloop/loop.pyx", line 2083, in uvloop.loop.Loop.create_connection
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/client.py", line 703, in _request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 548, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 1056, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 1406, in _create_direct_connection
+    raise last_exc
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 1375, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 1112, in _wrap_create_connection
+    async with ceil_timeout(
+               ^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/asyncio/timeouts.py", line 115, in __aexit__
+    raise TimeoutError from exc_val
+TimeoutError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/fastapi/applications.py", line 1134, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/middleware/cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/middleware/cors.py", line 144, in simple_response
+    await self.app(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/fastapi/routing.py", line 125, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/fastapi/routing.py", line 111, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/fastapi/routing.py", line 391, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/fastapi/routing.py", line 290, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/viraatmpaldar/Desktop/project-disaster /disaster-alert-system/main.py", line 149, in get_major_cities_weather
+    results = await asyncio.gather(*tasks)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/viraatmpaldar/Desktop/project-disaster /disaster-alert-system/services/weather_service.py", line 107, in get_current_weather_summary
+    weather, aqi = await asyncio.gather(weather_task, aqi_task)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/viraatmpaldar/Desktop/project-disaster /disaster-alert-system/services/weather_service.py", line 40, in get_air_quality
+    async with session.get(url, params=params, ssl=self.ssl_context) as resp:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/client.py", line 1425, in __aenter__
+    self._resp: _RetType = await self._coro
+                           ^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/client.py", line 707, in _request
+    raise ConnectionTimeoutError(
+aiohttp.client_exceptions.ConnectionTimeoutError: Connection timeout to host https://air-quality-api.open-meteo.com/v1/air-quality
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 13:47:31 IST)" was missed by 0:04:02.540014
+Error checking Agra: 
+Error checking Howrah: 
+Error checking Coimbatore: 
+Error checking Madurai: 
+Error checking Hubballi-Dharwad: 
+INFO:     127.0.0.1:62544 - "GET /alerts/filter?category=flood HTTP/1.1" 200 OK
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 13:52:31 IST)" was missed by 0:00:35.013243
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 14:02:31 IST)" was missed by 0:03:40.743286
+🔍 Scanning 98 cities for category: flood
+INFO:     127.0.0.1:62749 - "GET /alerts/filter?category=flood HTTP/1.1" 200 OK
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 14:22:31 IST)" was missed by 0:01:36.866800
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 14:37:31 IST)" was missed by 0:01:51.832200
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 14:47:31 IST)" was missed by 0:04:25.465837
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 15:02:31 IST)" was missed by 0:04:44.690416
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 15:07:31 IST)" was missed by 0:04:48.619624
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 15:22:31 IST)" was missed by 0:04:58.652132
+[2025-12-02 15:22:31.571945] Starting disaster monitoring...
+Error in monitoring: (psycopg2.OperationalError) could not translate host name "aws-1-ap-southeast-1.pooler.supabase.com" to address: nodename nor servname provided, or not known
+
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+🔍 Scanning 98 cities for category: flood
+Error checking Mumbai: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Delhi: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Kolkata: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Chennai: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Bengaluru: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Ahmedabad: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Hyderabad: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Jaipur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Lucknow: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Kanpur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Pune: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Nagpur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Indore: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Thane: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Bhopal: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Patna: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Visakhapatnam: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Vadodara: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Ghaziabad: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Agra: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Ludhiana: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Ranchi: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Faridabad: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Meerut: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Nashik: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Rajkot: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Srinagar: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Aurangabad: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Varanasi: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Dhanbad: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Navi Mumbai: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Allahabad: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Amritsar: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Howrah: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Coimbatore: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Gwalior: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Jabalpur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Vijayawada: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Jodhpur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Raipur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Madurai: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Guwahati: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Chandigarh: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Solapur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Hubballi-Dharwad: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Bareilly: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Kota: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Mysore: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Gurgaon: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Aligarh: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Moradabad: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Jalandhar: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Bhubaneswar: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Tiruchirappalli: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Salem: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Mira-Bhayandar: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Warangal: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Thiruvananthapuram: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Saharanpur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Bhiwandi: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Amravati: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Bikaner: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Guntur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Noida: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Bhilai: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Cuttack: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Firozabad: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Kochi: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Jamshedpur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Nellore: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Dehradun: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Bhavnagar: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Asansol: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Rourkela: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Nanded: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Kolhapur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Durgapur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Ajmer: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Akola: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Gulbarga: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Ujjain: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Jamnagar: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Loni: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Siliguri: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Ulhasnagar: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Jammu: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Sangli-Miraj & Kupwad: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Jhansi: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Mangalore: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Erode: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Belgaum: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Tirunelveli: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Ambattur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Malegaon: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Gaya: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Jalgaon: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Udaipur: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+Error checking Maheshtala: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+INFO:     127.0.0.1:62975 - "GET /alerts/filter?category=flood HTTP/1.1" 200 OK
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 15:32:31 IST)" was missed by 0:02:33.667473
+🔍 Scanning 98 cities for category: flood
+Error checking Delhi: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Mumbai: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Kolkata: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Chennai: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Bengaluru: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Ahmedabad: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Hyderabad: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Pune: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Lucknow: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Jaipur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Kanpur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Nagpur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Indore: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Thane: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Visakhapatnam: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Bhopal: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Vadodara: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Patna: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Ghaziabad: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Ludhiana: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Agra: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Nashik: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Ranchi: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Faridabad: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Meerut: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Rajkot: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Varanasi: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Srinagar: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Aurangabad: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Dhanbad: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Amritsar: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Allahabad: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Navi Mumbai: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Howrah: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Coimbatore: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Gwalior: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Jabalpur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Vijayawada: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Jodhpur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Madurai: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Raipur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Kota: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Guwahati: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Solapur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Chandigarh: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Bareilly: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Hubballi-Dharwad: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Moradabad: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Mysore: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Aligarh: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Jalandhar: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Gurgaon: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Tiruchirappalli: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Bhubaneswar: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Salem: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Warangal: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Mira-Bhayandar: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Thiruvananthapuram: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Bhiwandi: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Saharanpur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Guntur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Amravati: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Bikaner: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Noida: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Bhilai: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Jamshedpur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Cuttack: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Firozabad: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Kochi: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Nellore: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Dehradun: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Bhavnagar: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Asansol: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Durgapur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Rourkela: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Kolhapur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Nanded: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Ajmer: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Akola: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Jamnagar: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Gulbarga: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Ujjain: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Loni: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Siliguri: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Ulhasnagar: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Jhansi: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Jammu: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Sangli-Miraj & Kupwad: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Mangalore: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Erode: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Ambattur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Belgaum: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Tirunelveli: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Gaya: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Malegaon: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Udaipur: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Jalgaon: Connection timeout to host https://api.open-meteo.com/v1/forecast
+Error checking Maheshtala: Connection timeout to host https://api.open-meteo.com/v1/forecast
+INFO:     127.0.0.1:62981 - "GET /alerts/filter?category=flood HTTP/1.1" 200 OK
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 15:42:31 IST)" was missed by 0:04:23.230580
+ERROR:    Exception in ASGI application
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 1357, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 995, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 1026, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/resolver.py", line 39, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "uvloop/loop.pyx", line 1529, in getaddrinfo
+socket.gaierror: [Errno 8] nodename nor servname provided, or not known
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/uvicorn/protocols/http/httptools_impl.py", line 409, in run_asgi
+    result = await app(  # type: ignore[func-returns-value]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/uvicorn/middleware/proxy_headers.py", line 60, in __call__
+    return await self.app(scope, receive, send)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/fastapi/applications.py", line 1134, in __call__
+    await super().__call__(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/applications.py", line 107, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/middleware/errors.py", line 186, in __call__
+    raise exc
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/middleware/errors.py", line 164, in __call__
+    await self.app(scope, receive, _send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/middleware/cors.py", line 93, in __call__
+    await self.simple_response(scope, receive, send, request_headers=headers)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/middleware/cors.py", line 144, in simple_response
+    await self.app(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/middleware/exceptions.py", line 63, in __call__
+    await wrap_app_handling_exceptions(self.app, conn)(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/fastapi/middleware/asyncexitstack.py", line 18, in __call__
+    await self.app(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/routing.py", line 716, in __call__
+    await self.middleware_stack(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/routing.py", line 736, in app
+    await route.handle(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/routing.py", line 290, in handle
+    await self.app(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/fastapi/routing.py", line 125, in app
+    await wrap_app_handling_exceptions(app, request)(scope, receive, send)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/_exception_handler.py", line 53, in wrapped_app
+    raise exc
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/starlette/_exception_handler.py", line 42, in wrapped_app
+    await app(scope, receive, sender)
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/fastapi/routing.py", line 111, in app
+    response = await f(request)
+               ^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/fastapi/routing.py", line 391, in app
+    raw_response = await run_endpoint_function(
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/fastapi/routing.py", line 290, in run_endpoint_function
+    return await dependant.call(**values)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/viraatmpaldar/Desktop/project-disaster /disaster-alert-system/main.py", line 149, in get_major_cities_weather
+    results = await asyncio.gather(*tasks)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/viraatmpaldar/Desktop/project-disaster /disaster-alert-system/services/weather_service.py", line 107, in get_current_weather_summary
+    weather, aqi = await asyncio.gather(weather_task, aqi_task)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/viraatmpaldar/Desktop/project-disaster /disaster-alert-system/services/weather_service.py", line 24, in get_open_meteo_forecast
+    async with session.get(self.open_meteo_base, params=params, ssl=self.ssl_context) as resp:
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/client.py", line 1425, in __aenter__
+    self._resp: _RetType = await self._coro
+                           ^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/client.py", line 703, in _request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 548, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 1056, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Library/Frameworks/Python.framework/Versions/3.12/lib/python3.12/site-packages/aiohttp/connector.py", line 1363, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host api.open-meteo.com:443 ssl:<ssl.SSLContext object at 0x105d7ced0> [nodename nor servname provided, or not known]
+🔍 Scanning 98 cities for category: flood
+INFO:     127.0.0.1:63233 - "GET /alerts/filter?category=flood HTTP/1.1" 200 OK
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 16:02:31 IST)" was missed by 0:02:56.515062
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 16:57:31 IST)" was missed by 0:04:35.651819
+[2025-12-02 15:42:31.582003] Starting disaster monitoring...
+[2025-12-02 16:02:31.641314] Starting disaster monitoring...
+Error in monitoring: (psycopg2.OperationalError) could not receive data from server: Operation timed out
+SSL SYSCALL error: Operation timed out
+
+[SQL: SELECT users.id AS users_id, users.email AS users_email, users.full_name AS users_full_name, users.phone AS users_phone, users.home_location AS users_home_location, users.workplace_location AS users_workplace_location, users.frequent_locations AS users_frequent_locations 
+FROM users]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+[2025-12-02 16:07:31.572203] Starting disaster monitoring...
+[2025-12-02 16:12:31.572252] Starting disaster monitoring...
+[2025-12-02 16:17:31.586427] Starting disaster monitoring...
+[2025-12-02 16:22:31.571120] Starting disaster monitoring...
+[2025-12-02 16:27:31.572441] Starting disaster monitoring...
+[2025-12-02 16:32:31.573751] Starting disaster monitoring...
+[2025-12-02 16:37:31.572298] Starting disaster monitoring...
+[2025-12-02 16:42:31.570568] Starting disaster monitoring...
+INFO:     127.0.0.1:63922 - "GET /weather/major-cities HTTP/1.1" 200 OK
+[2025-12-02 16:57:31.578321] Starting disaster monitoring...
+Error in monitoring: (psycopg2.OperationalError) could not receive data from server: Operation timed out
+SSL SYSCALL error: Operation timed out
+
+[SQL: SELECT users.id AS users_id, users.email AS users_email, users.full_name AS users_full_name, users.phone AS users_phone, users.home_location AS users_home_location, users.workplace_location AS users_workplace_location, users.frequent_locations AS users_frequent_locations 
+FROM users]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+[2025-12-02 17:02:31.571860] Starting disaster monitoring...
+[2025-12-02 17:07:31.571007] Starting disaster monitoring...
+[2025-12-02 17:12:31.571841] Starting disaster monitoring...
+🔍 Scanning 98 cities for category: flood
+INFO:     127.0.0.1:64137 - "GET /alerts/filter?category=flood HTTP/1.1" 200 OK
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 18:32:31 IST)" was missed by 0:01:36.477729
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 18:47:31 IST)" was missed by 0:02:29.384600
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 19:22:31 IST)" was missed by 0:01:29.472117
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 19:37:31 IST)" was missed by 0:04:34.264057
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 19:57:31 IST)" was missed by 0:02:29.334671
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 20:12:31 IST)" was missed by 0:04:08.199074
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 20:27:31 IST)" was missed by 0:04:13.176527
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 20:32:31 IST)" was missed by 0:00:06.312936
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 20:42:31 IST)" was missed by 0:00:37.097238
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 20:57:31 IST)" was missed by 0:03:56.153037
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 21:17:31 IST)" was missed by 0:00:23.139847
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 21:32:31 IST)" was missed by 0:00:49.137993
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 21:47:31 IST)" was missed by 0:02:48.087095
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 22:02:31 IST)" was missed by 0:03:35.996579
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 22:17:31 IST)" was missed by 0:04:10.984181
+Run time of job "monitor_all_disasters_db (trigger: interval[0:05:00], next run at: 2025-12-02 22:27:31 IST)" was missed by 0:04:59.720037
