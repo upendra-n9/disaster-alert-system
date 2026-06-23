@@ -3,5 +3,14 @@ node_modules/
 models/
 *.pkl
 
-project_secrets.md
-temp_secrets.md
+# logs
+*.log
+
+# backups
+*.bak
+
+# system files
+AppData/
+
+# Android build files
+app/build/
